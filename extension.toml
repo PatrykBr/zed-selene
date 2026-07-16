@@ -1,0 +1,15 @@
+id = "selene"
+name = "Selene"
+version = "1.0.0"
+schema_version = 1
+authors = ["PatrykBr"]
+description = "Live Selene diagnostics for Lua and Luau."
+repository = "https://github.com/PatrykBr/zed-selene"
+
+[language_servers.selene]
+name = "Selene"
+languages = ["Lua", "Luau"]
+
+[language_servers.selene.language_ids]
+"Lua" = "lua"
+"Luau" = "luau"
